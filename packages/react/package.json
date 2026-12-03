@@ -20,7 +20,8 @@
   },
   "dependencies": {
     "@frontegg/js": "7.138.0",
-    "@frontegg/react-hooks": "7.138.0"
+    "@frontegg/react-hooks": "7.138.0",
+    "@frontegg/rest-api": "7.138.0"
   },
   "peerDependencies": {
     "react": ">16.9.0",
