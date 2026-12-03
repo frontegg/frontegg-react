@@ -2514,57 +2514,57 @@
   resolved "https://registry.yarnpkg.com/@frontegg/entitlements-javascript-commons/-/entitlements-javascript-commons-1.1.2.tgz#8c771cac0796fde5bbc05abe750cb6b8677ec2c6"
   integrity sha512-vwCFxj9KSIKHXinOH0HbBf4DhKRbUWhjCnL14+JfQnwuEl/zKtSGZoZecrXcPajWUypdi0uT+8q3GGcqnCW13Q==
 
-"@frontegg/js@7.138.0":
-  version "7.138.0"
-  resolved "https://registry.yarnpkg.com/@frontegg/js/-/js-7.138.0.tgz#e9801d607d98a40f1a5c2e39e6c14c677161098f"
-  integrity sha512-OgGIvi4mvFKmNeerE0b7weF58nuAj9cARbCFEjfC3APTqXq5bWmZaQQ0rT6ZlwQl3WgHsFnvCvogwwQHDXcBaQ==
+"@frontegg/js@7.139.0":
+  version "7.139.0"
+  resolved "https://registry.yarnpkg.com/@frontegg/js/-/js-7.139.0.tgz#b8367a17b89d6639d102e58ee053dfdc82f97a8a"
+  integrity sha512-wUOJoYPoG/7CzgICNJ2fkg3LcmorkkubCwd98eMPgZz88y323pfuw1JivawBCEv6Scag6GUV8DrtbElVHpT9jg==
   dependencies:
     "@babel/runtime" "^7.18.6"
-    "@frontegg/types" "7.138.0"
+    "@frontegg/types" "7.139.0"
 
-"@frontegg/react-hooks@7.138.0":
-  version "7.138.0"
-  resolved "https://registry.yarnpkg.com/@frontegg/react-hooks/-/react-hooks-7.138.0.tgz#41004552e1dc78e5846fc480966f0ee5d3f695ef"
-  integrity sha512-Go/kAlmLdEALhvrli3qdNuDKWY+ulWNDPka1AkPtFqCoAE6AdC+j3EOpPTsC4ki9YONBizaHla/MtQhWnNXosA==
+"@frontegg/react-hooks@7.139.0":
+  version "7.139.0"
+  resolved "https://registry.yarnpkg.com/@frontegg/react-hooks/-/react-hooks-7.139.0.tgz#6ea8847a868eb747699e767a7d77a3fd3d4cec82"
+  integrity sha512-aTuHBM8R6ZR1s8lozYlgATWfoNhlz4bicDZwlWk2K0+8TyKkr8uQ/fLq3wg3zUu6M+mMw88I8XEas8DY/AGSTg==
   dependencies:
     "@babel/runtime" "^7.18.6"
-    "@frontegg/redux-store" "7.138.0"
-    "@frontegg/types" "7.138.0"
+    "@frontegg/redux-store" "7.139.0"
+    "@frontegg/types" "7.139.0"
     "@types/react" "*"
     "@types/react-is" "^17.0.7"
     get-value "^3.0.1"
     react-is "^17.0.2"
     use-sync-external-store "^1.2.2"
 
-"@frontegg/redux-store@7.138.0":
-  version "7.138.0"
-  resolved "https://registry.yarnpkg.com/@frontegg/redux-store/-/redux-store-7.138.0.tgz#a278d2dd0e60ec44d284bfc3502c8bb402e60509"
-  integrity sha512-bBjeI9GBqMnYfIxbS7FjEBGlNjUH8H5mn7q1T9mTpqvA/yQyK4w7V3jZbIN09eEhNmxnrLiM4X/EpmIypJV5aw==
+"@frontegg/redux-store@7.139.0":
+  version "7.139.0"
+  resolved "https://registry.yarnpkg.com/@frontegg/redux-store/-/redux-store-7.139.0.tgz#ca948e080a873e0b87993104628e4c2aabdfe66a"
+  integrity sha512-LcL/pTfUhXYDZ4pshK6Hor94TGpILhqGwCFjAMjByAbOt1YeJtmuJffNHBBXV7vxH7XmImKzdtmw0KyuwubmlQ==
   dependencies:
     "@babel/runtime" "^7.18.6"
     "@frontegg/entitlements-javascript-commons" "1.1.2"
-    "@frontegg/rest-api" "7.138.0"
+    "@frontegg/rest-api" "7.139.0"
     fast-deep-equal "3.1.3"
     get-value "^3.0.1"
     proxy-compare "^3.0.0"
     set-value "^4.1.0"
     uuid "^10.0.0"
 
-"@frontegg/rest-api@7.138.0":
-  version "7.138.0"
-  resolved "https://registry.yarnpkg.com/@frontegg/rest-api/-/rest-api-7.138.0.tgz#a40293a1eab6a4b5301ad7e5fbe32e1976212948"
-  integrity sha512-pFrWxSVshayFjdnf+lJmtUzmcck6I8JYrYeTiJfnYlTaJUABNoWwVaI951D3NmwysefeIgpgB2l3LQfyBD1tYw==
+"@frontegg/rest-api@7.139.0":
+  version "7.139.0"
+  resolved "https://registry.yarnpkg.com/@frontegg/rest-api/-/rest-api-7.139.0.tgz#0cc6cf27be68d73374ad157c4f116f4c648b317e"
+  integrity sha512-oXChyyiWzUxG8CoVSIhh5y7V+OzoP/7fTwTYVvgtKJ57HVV+Lne+7opB7FkHj5C3hfLGvDn+ZH8vhtgPihbKxw==
   dependencies:
     "@babel/runtime" "^7.18.6"
     "@frontegg/entitlements-javascript-commons" "1.1.2"
 
-"@frontegg/types@7.138.0":
-  version "7.138.0"
-  resolved "https://registry.yarnpkg.com/@frontegg/types/-/types-7.138.0.tgz#0bba222f126263da30b8d9f2c6bd443040a5e90d"
-  integrity sha512-+oeJ7Xl3FJ8dhjRZqz8oOBTzbSxYHfdOpYDimeUqsfobhyHtEHiTt9+BtZYkBZc8AVuiDWPMzZ+cgIphSDtJKA==
+"@frontegg/types@7.139.0":
+  version "7.139.0"
+  resolved "https://registry.yarnpkg.com/@frontegg/types/-/types-7.139.0.tgz#b9f960c7a4ed7435e0fac73c083f6223e287b10b"
+  integrity sha512-WiC+36aEC4gmSDpwjEuZzcgIQkTfuYSLklBdpD3b8y+82JrRT8ZBhdK9ILQD8ew8llBTae7oj39MQ+cV9fZbJg==
   dependencies:
     "@babel/runtime" "^7.18.6"
-    "@frontegg/redux-store" "7.138.0"
+    "@frontegg/redux-store" "7.139.0"
     csstype "^3.0.9"
     deepmerge "^4.2.2"
 
