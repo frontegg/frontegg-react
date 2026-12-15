@@ -17,6 +17,20 @@ Use the package manager [npm](https://www.npmjs.com/) to install frontegg React.
 npm install @frontegg/react react-router-dom
 ```
 
+### React Router support
+
+`@frontegg/react` works with React Router v5, v6 and v7 through `react-router-dom`.
+
+React Router v8 no longer publishes `react-router-dom` and exports everything from `react-router`. If `react-router-dom`
+is not installed, `@frontegg/react` automatically uses `react-router` instead:
+
+```bash
+npm install @frontegg/react react-router
+```
+
+Make sure only one of the two packages is installed in your app, so that `@frontegg/react` and your own routes share the
+same router instance. Note that React Router v8 requires React 19.2.7 or later.
+
 ## Configuration
 
 Wrap your root component with `Frontegg Provider`:
