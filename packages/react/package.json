@@ -31,9 +31,6 @@
   "peerDependenciesMeta": {
     "react-router": {
       "optional": true
-    },
-    "react-router-dom": {
-      "optional": true
     }
   },
   "gitHead": "00c0bd425a211916eec1170b8359cf302727b338"
