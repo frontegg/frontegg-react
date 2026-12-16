@@ -1,5 +1,18 @@
 # Change Log
 
+## [7.21.1](https://github.com/frontegg/frontegg-react/compare/v7.21.0...v7.21.1) (2026-12-16)
+
+- FR-29321 - Fixed login box treating redirect path prefixes as Frontegg routes
+
+
+- FR-24457 - Fixed account search showing results of an older search
+- FR-27918 - Fixed SSO guide IdPs staying disabled after going back
+
+
+### React Wrapper 7.21.1:
+- Revert "Support React Router v8 (react-router fallback in routerProxy)"
+- Support React Router v8 (react-router fallback in routerProxy)
+
 ## [7.21.0](https://github.com/frontegg/frontegg-react/compare/v7.20.3...v7.21.0) (2026-11-26)
 
 - FR-28678 - Fixed ua-parser-js ReDoS in the admin portal
