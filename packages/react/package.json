@@ -25,13 +25,7 @@
   "peerDependencies": {
     "react": ">16.9.0",
     "react-dom": ">16.9.0",
-    "react-router": ">=5.0.0",
     "react-router-dom": ">5.0.0"
-  },
-  "peerDependenciesMeta": {
-    "react-router": {
-      "optional": true
-    }
   },
   "gitHead": "00c0bd425a211916eec1170b8359cf302727b338"
 }

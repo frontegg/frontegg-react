@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
-import { useLocation, UseHistory } from './routerProxy';
+import { useLocation } from 'react-router-dom';
+import { UseHistory } from './routerProxy';
 
 interface UseQueryKeeperProps {
   history: UseHistory;

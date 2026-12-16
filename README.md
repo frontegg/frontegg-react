@@ -17,34 +17,6 @@ Use the package manager [npm](https://www.npmjs.com/) to install frontegg React.
 npm install @frontegg/react react-router-dom
 ```
 
-### React Router support
-
-`@frontegg/react` works with React Router v5, v6 and v7 through `react-router-dom`, which is a peer dependency.
-No extra configuration is needed.
-
-#### React Router v8
-
-React Router v8 no longer publishes `react-router-dom` and exports everything from `react-router` (v8 requires
-React 19.2.7 or later). Pass the router module your app uses to `FronteggProvider` through the `router` prop:
-
-```js
-import * as ReactRouter from 'react-router';
-import { FronteggProvider } from '@frontegg/react';
-
-<FronteggProvider router={ReactRouter} contextOptions={{ baseUrl: '...' }}>
-  <App />
-</FronteggProvider>;
-```
-
-The explicit `router` prop is recommended on v8 because a `react-router-dom` copy can still end up in your
-`node_modules` (it is a peer dependency of this package, and other dependencies may pull it in). Without the prop,
-`@frontegg/react` auto-detects `react-router-dom` first and may then use that copy instead of your v8 router, which
-leads to two routers being mounted. With the prop, only the module you pass is used. The module must provide at least
-`BrowserRouter`, `useLocation`, `useInRouterContext` and `useNavigate`.
-
-When `react-router-dom` is not installed at all, `@frontegg/react` falls back to `react-router` automatically.
-You can also skip the router detection entirely by passing your own `history` prop.
-
 ## Configuration
 
 Wrap your root component with `Frontegg Provider`:
