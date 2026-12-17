@@ -2,7 +2,7 @@ import React, { FC, ReactNode, useCallback, useEffect, useMemo, useRef } from 'r
 import { initialize } from '@frontegg/js';
 import { FronteggAppOptions } from '@frontegg/types';
 import { FronteggStoreProvider } from '@frontegg/react-hooks';
-import { BrowserRouter, useHistory, UseHistory } from './routerProxy';
+import { BrowserRouter, ReactRouterModule, RouterModuleProvider, useHistory, UseHistory } from './routerProxy';
 import { ContextHolder, RedirectOptions, FronteggFrameworks } from '@frontegg/rest-api';
 import { AppHolder } from '@frontegg/js/AppHolder';
 import { isAuthRoute, AuthPageRoutes, defaultFronteggRoutes } from '@frontegg/redux-store';
@@ -13,10 +13,16 @@ import { AlwaysRenderInProvider, HistoryObject } from './AlwaysRenderInProvider'
 export type FronteggProviderProps = FronteggAppOptions & {
   appName?: string;
   history?: UseHistory;
+  /**
+   * The React Router module used by your app, e.g. `import * as ReactRouter from 'react-router'` (React Router v8).
+   * When provided it is used instead of the auto-detected `react-router-dom`, which may be a different copy
+   * hoisted from another dependency. Not needed for React Router v5-v7 with `react-router-dom`.
+   */
+  router?: ReactRouterModule;
   children?: ReactNode;
 };
 
-type ConnectorProps = Omit<FronteggProviderProps, 'history'> & {
+type ConnectorProps = Omit<FronteggProviderProps, 'history' | 'router'> & {
   history: HistoryObject;
   isExternalHistory?: boolean;
 };
@@ -115,7 +121,7 @@ export const Connector: FC<ConnectorProps> = ({ history, appName, isExternalHist
   );
 };
 
-export const FronteggProvider: FC<FronteggProviderProps> = (props) => {
+const FronteggProviderWithRouter: FC<Omit<FronteggProviderProps, 'router'>> = (props) => {
   const history = useHistory();
 
   if (props.history || history) {
@@ -130,5 +136,13 @@ export const FronteggProvider: FC<FronteggProviderProps> = (props) => {
     <BrowserRouter basename={props.basename}>
       <ConnectorHistory {...props}>{props.children}</ConnectorHistory>
     </BrowserRouter>
+  );
+};
+
+export const FronteggProvider: FC<FronteggProviderProps> = ({ router, ...props }) => {
+  return (
+    <RouterModuleProvider value={router}>
+      <FronteggProviderWithRouter {...props} />
+    </RouterModuleProvider>
   );
 };
