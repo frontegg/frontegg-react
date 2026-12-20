@@ -145,6 +145,17 @@ jobs:
           SLACK_USERNAME: ${{ github.actor }}
           SLACK_WEBHOOK:  ${{ secrets.SLACK_PRODUCTION_TOKEN }}
           MSG_MINIMAL: Commit,actions url
+      - name: Notify Slack frontend-frameworks channel
+        uses: rtCamp/action-slack-notify@v2
+        continue-on-error: true
+        env:
+          SLACK_COLOR: ${{ job.status }}
+          SLACK_ICON: https://avatars.githubusercontent.com/u/67857107?s=40&v=4
+          SLACK_MESSAGE: '${{ github.actor }} has deployed @frontegg/react version: ${{ steps.set_current_version.outputs.CURRENT_VERSION }} :rocket:'
+          SLACK_TITLE: '@frontegg/react version: ${{ steps.set_current_version.outputs.CURRENT_VERSION }} has been successfully published'
+          SLACK_USERNAME: ${{ github.actor }}
+          SLACK_WEBHOOK: ${{ secrets.SLACK_FRONTEND_FRAMEWORKS_WEBHOOK }}
+          MSG_MINIMAL: Commit,actions url
       - uses: actions/github-script@0.8.0
         with:
           github-token: ${{secrets.GITHUB_TOKEN}}
