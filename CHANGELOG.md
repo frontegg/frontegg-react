@@ -1,5 +1,10 @@
 # Change Log
 
+## [7.21.2](https://github.com/frontegg/frontegg-react/compare/v7.21.1...v7.21.2) (2026-12-17)
+
+
+### React Wrapper 7.21.2:
+
 ## [7.21.1](https://github.com/frontegg/frontegg-react/compare/v7.21.0...v7.21.1) (2026-12-16)
 
 - FR-29321 - Fixed login box treating redirect path prefixes as Frontegg routes
@@ -10,8 +15,6 @@
 
 
 ### React Wrapper 7.21.1:
-- Revert "Support React Router v8 (react-router fallback in routerProxy)"
-- Support React Router v8 (react-router fallback in routerProxy)
 
 ## [7.21.0](https://github.com/frontegg/frontegg-react/compare/v7.20.3...v7.21.0) (2026-11-26)
 
